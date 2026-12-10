@@ -1,0 +1,43 @@
+Python 3.12.16, NumPy 2.3.5
+
+$ python checks/cp19_metric_control.py
+Ordinary slot, L on the three coordinate directions: 2/9, 2/9, 2/9
+Pure nonsinglet triple, L eigenvalue: 2/9
+
+b = 1, exact slope = 54/55 (0.981818182)
+  input radius 1e-01, returned radius / input = 0.980726052
+  input radius 1e-03, returned radius / input = 0.981818072
+  input radius 1e-05, returned radius / input = 0.981818182
+
+b = 9/16, exact slope = 16/15 (1.066666667)
+  input radius 1e-01, returned radius / input = 1.065266974
+  input radius 1e-03, returned radius / input = 1.066666526
+  input radius 1e-05, returned radius / input = 1.066666667
+
+$ python checks/table1_proofs.py
+Ordinary shapes: exact slot, pair and four triple blocks verified.
+Marked spinor: cubic tilt, opposite ray and eight real derivatives verified.
+Bilinear: exact spectrum, unit singlets, four derivatives and norm bounds verified.
+Ordinary columns: contraction samples, determinant and zero-current checks passed.
+Mixed triple: relative factor 0.900000000; transverse factor 1.079999997.
+Ascent inequality passed for 48 deterministic mixed inputs.
+All checks passed.
+
+$ python checks/multispin_holonomy.py
+Polarized triples: product and entangled roots; doublet and quartet Casimirs verified.
+Determinant multipliers: 1 (18), 2/3 (45), 1/3 (48), 0 (17). Weakest normal: 9/10.
+Mixed saddle: squared fraction 0.03972153, radius 0.37334053, multiplier 1.63722813.
+Exact Clifford products: triangular lift squared = -1; matched witnesses = +1 and -1.
+Visit class: 14 of 306 words, 10 positive and 4 negative. Gains: triple 3/7, bridge 1.
+Record overlaps: endpoint 1; ordered prefixes 1/16; distinct orthogonal records 0.
+Reciprocal and same-sense lifts: one-copy central signs +1 and -1; pair squares +1.
+All checks passed.
+
+$ python checks/coprojection.py
+Pair: identical marginals, coincidence weights 1/2 and 0, penalty ratio 2/3.
+Cube: exact cost spectra in 2 and 3 modes; odd bound 12/25 and bridge ratio 4/7.
+Registrations: shared alternating weights 1 and 1/9; independent densities agree at 1/8.
+Flavour: 2 aligned modes at fixed projection, 4 with both; fixed-axis ceiling 7/9.
+Antipodal root: longitudinal current 1/3, radial multiplier 0, transverse 1.666666666.
+Opposite-current superposition: zero cone, raw gain 1/2, norm bound 3/5.
+All checks passed.

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+type: software
+title: "Verification scripts for The common return map on five Spin(4) carriers"
+version: "1.0.0"
+message: "If you use these verification scripts, please cite the archived software release."
+authors:
+  - family-names: Dlabal
+    given-names: Milan
+    orcid: "https://orcid.org/0009-0003-2780-069X"
+license: MIT
+repository-code: "https://github.com/MilanDlabal/spin4-carriers"
+abstract: >-
+  Four Python scripts reproduce calculations for a common return map on
+  five Spin(4) carriers. They check the dependence on the shape metric,
+  the entries of Table 1, multi-spin triples and closed-loop holonomy,
+  and co-projection of two and three completed carriers.
+keywords:
+  - Clifford algebra
+  - Spin(4)
+  - fixed points
+  - holonomy
